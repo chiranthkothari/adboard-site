@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdBoard — Your AdMob earnings, beautifully in your pocket</title>
+  <meta name="description" content="AdBoard is an offline-first Android dashboard for your Google AdMob earnings: hero earnings, trends, breakdowns, home-screen widgets, and alerts." />
+  <!--
+    Google Search Console verification (URL-prefix property):
+    After you add this site as a property, Google gives you a meta tag like the one below.
+    Paste it here, commit, then click Verify.
+    <meta name="google-site-verification" content="REPLACE_WITH_YOUR_TOKEN" />
+  -->
+  <style>
+    :root {
+      --blue: #1a73e8;
+      --blue-deep: #0b57d0;
+      --ink: #15181d;
+      --muted: #5a6472;
+      --bg: #f6f8fe;
+      --card: #ffffff;
+      --line: #e3e8f2;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Figtree", "Google Sans", "Segoe UI", Roboto, system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 24px 0;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 20px; }
+    .brand .tile {
+      width: 40px; height: 40px; border-radius: 11px;
+      background: #f4f6fd; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 2px 8px rgba(11,87,208,.15);
+    }
+    nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 15px; }
+    nav a:hover { color: var(--blue-deep); }
+
+    .hero { text-align: center; padding: 56px 0 40px; }
+    .hero h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.1; margin: 0 0 16px; letter-spacing: -0.5px; }
+    .hero p { font-size: clamp(17px, 2.5vw, 21px); color: var(--muted); max-width: 620px; margin: 0 auto 28px; }
+    .badge {
+      display: inline-block; background: #e7f0ff; color: var(--blue-deep);
+      padding: 6px 14px; border-radius: 999px; font-weight: 600; font-size: 13px; margin-bottom: 20px;
+    }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin: 36px 0; }
+    .feature {
+      background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px;
+    }
+    .feature .dot { width: 38px; height: 38px; border-radius: 11px; background: #e7f0ff; display:flex; align-items:center; justify-content:center; margin-bottom: 12px; }
+    .feature h3 { margin: 0 0 6px; font-size: 17px; }
+    .feature p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    .section-title { text-align:center; font-size: 28px; margin: 48px 0 8px; }
+    .section-sub { text-align:center; color: var(--muted); margin: 0 0 8px; }
+
+    footer { border-top: 1px solid var(--line); margin-top: 56px; padding: 28px 0 56px; color: var(--muted); font-size: 14px; }
+    footer a { color: var(--blue-deep); text-decoration: none; font-weight: 600; }
+    .foot-row { display:flex; flex-wrap: wrap; gap: 16px; align-items:center; justify-content: space-between; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <span class="tile">
+          <!-- Stacked-layers mark (matches the app icon) -->
+          <svg width="26" height="26" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M29 65 L54 54 L79 65 L54 76 Z" fill="#c8d1fb" stroke="#c8d1fb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+            <path d="M29 56 L54 45 L79 56 L54 67 Z" fill="#8fa1f6" stroke="#8fa1f6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+            <path d="M29 47 L54 36 L79 47 L54 58 Z" fill="#3e63f2" stroke="#3e63f2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+          </svg>
+        </span>
+        AdBoard
+      </div>
+      <nav><a href="privacy.html">Privacy</a></nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge">Android · Google AdMob</span>
+      <h1>Your AdMob earnings, beautifully in your pocket</h1>
+      <p>
+        AdBoard is a fast, offline-first dashboard for your Google AdMob revenue. See today's
+        earnings, trends over time, breakdowns by app and country, home-screen widgets, and
+        earnings alerts — all in a clean, modern interface.
+      </p>
+    </section>
+
+    <h2 class="section-title">What AdBoard does</h2>
+    <p class="section-sub">It reads your AdMob reports and presents them clearly. It never changes anything in your account.</p>
+
+    <div class="grid">
+      <div class="feature">
+        <div class="dot">⚡</div>
+        <h3>Real-time earnings</h3>
+        <p>Today, yesterday and month-to-date revenue, impressions, eCPM and CTR with period comparisons.</p>
+      </div>
+      <div class="feature">
+        <div class="dot">📈</div>
+        <h3>Trends &amp; breakdowns</h3>
+        <p>Earnings over time, plus breakdowns by app, ad format, country and platform.</p>
+      </div>
+      <div class="feature">
+        <div class="dot">🧩</div>
+        <h3>Home-screen widgets</h3>
+        <p>Glance at today's revenue and a 7-day chart without opening the app.</p>
+      </div>
+      <div class="feature">
+        <div class="dot">🔔</div>
+        <h3>Smart alerts</h3>
+        <p>Optional notifications when earnings cross a threshold or change sharply day over day.</p>
+      </div>
+      <div class="feature">
+        <div class="dot">🔒</div>
+        <h3>Read-only &amp; private</h3>
+        <p>Uses read-only access to your AdMob reports. Your data stays on your device.</p>
+      </div>
+      <div class="feature">
+        <div class="dot">🌙</div>
+        <h3>Light &amp; dark</h3>
+        <p>A clean Material design with full light and dark themes.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">Connect securely</h2>
+    <p class="section-sub">
+      Sign in with the Google account that owns your AdMob publisher. AdBoard requests only the
+      read-only AdMob scope and you can revoke access at any time from your Google Account.
+    </p>
+
+    <footer>
+      <div class="foot-row">
+        <div>© 2026 AdBoard. All rights reserved.</div>
+        <div>
+          <a href="privacy.html">Privacy Policy</a>
+          &nbsp;·&nbsp;
+          <a href="mailto:chiranthkothari96@gmail.com">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
